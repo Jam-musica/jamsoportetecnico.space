@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JAM Soporte Técnico — Soluciones de Software Empresarial</title>
+  <meta name="description" content="JAM Soporte Técnico: Soporte remoto, administración de sistemas, servicios web, ciberseguridad, automatización y GLPI. 100% remoto para PYMES en Colombia." />
+  <meta property="og:title" content="JAM Soporte Técnico" />
+  <meta property="og:description" content="Soporte remoto, administración de servidores, GLPI y ciberseguridad." />
+  <meta property="og:image" content="assets/images/banner.jpg" />
+  <link rel="icon" href="assets/images/logo.png" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <img src="assets/images/logo.png" alt="JAM Soporte Técnico" class="logo" />
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="cta" href="https://wa.me/573028306090?text=Hola%20JAM%20Soporte%20Técnico">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Soluciones de Software Empresarial</h1>
+          <p>Soporte 100% remoto: servidores, GLPI, ciberseguridad, automatización y más.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#contacto">Solicitar diagnóstico</a>
+            <a class="btn ghost" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+        <img class="hero-img" src="assets/images/banner.jpg" alt="Banner JAM Soporte Técnico" />
+      </div>
+    </section>
+
+    <section id="servicios" class="section">
+      <div class="container">
+        <h2>Servicios</h2>
+        <p class="muted">Ofrecemos servicios 100% remotos con herramientas seguras (RustDesk, SSH, Zoom/Meet/Teams).</p>
+
+        <div class="grid services-grid">
+          <!-- Card ejemplo -->
+          <article class="card">
+            <h3>💻 Soporte Técnico Remoto</h3>
+            <ul>
+              <li>Resolución en Windows / Linux / macOS</li>
+              <li>Instalación de software (Office, antivirus)</li>
+              <li>Limpieza de virus y optimización</li>
+              <li>Soporte impresoras en red</li>
+            </ul>
+            <button class="btn small" data-modal="modal-soporte">Ver más</button>
+          </article>
+
+          <article class="card">
+            <h3>🛠️ Administración de Sistemas (Remota)</h3>
+            <ul>
+              <li>Servidores Windows / Linux</li>
+              <li>Usuarios, permisos y políticas</li>
+              <li>Monitoreo y backups en la nube</li>
+            </ul>
+            <button class="btn small" data-modal="modal-admin">Ver más</button>
+          </article>
+
+          <article class="card">
+            <h3>🌐 Servicios Web y Nube</h3>
+            <ul>
+              <li>Nextcloud, hosting, correos corporativos</li>
+              <li>Migración de sitios y bases de datos</li>
+            </ul>
+            <button class="btn small" data-modal="modal-web">Ver más</button>
+          </article>
+
+          <!-- Agrega más cards para ciberseguridad, automatización, comunicaciones, GLPI, ERP -->
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="section alt">
+      <div class="container">
+        <h2>Sobre JAM Soporte Técnico</h2>
+        <p>Ofrecemos soluciones confiables y personalizadas para PYMES en Colombia. Misión, visión y valores centrados en el cliente: <strong>Orientación al cliente, Excelencia, Trabajo en equipo, Innovación</strong>.</p>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2>Contacto</h2>
+        <form id="contactForm" data-formspree="YOUR_FORM_ID">
+          <label>
+            <span>Nombre</span>
+            <input name="name" type="text" required />
+          </label>
+          <label>
+            <span>Correo</span>
+            <input name="email" type="email" required />
+          </label>
+          <label>
+            <span>Mensaje</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Enviar</button>
+            <a class="btn ghost" href="https://cal.com" target="_blank" rel="noopener">Agendar llamada</a>
+          </div>
+        </form>
+        <div class="contact-info">
+          <p>Tel: <a href="tel:+573028306090">302 8306090</a> • Email: <a href="mailto:jamsoftwaresolucion@gmail.com">jamsoftwaresolucion@gmail.com</a></p>
+          <p>Síguenos: <a href="https://www.instagram.com/jam_software_solucion/">Instagram</a> • <a href="https://www.facebook.com/profile.php?id=100088389411494">Facebook</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> JAM Soporte Técnico — Soluciones de Software Empresarial</p>
+    </div>
+  </footer>
+
+  <!-- Modales de detalle (ocultos) -->
+  <div id="modal-soporte" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" data-close>&times;</button>
+      <h3>Soporte Técnico Remoto</h3>
+      <p>Trabajo remoto con RustDesk / SSH / Zoom.</p>
+      <ul>
+        <li>Asistencia remota y sesiones guiadas</li>
+        <li>Resolución de problemas y optimización</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="modal-admin" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" data-close>&times;</button>
+      <h3>Administración de Sistemas</h3>
+      <p>Configuración de servidores, backups y monitoreo.</p>
+    </div>
+  </div>
+
+  <div id="modal-web" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" data-close>&times;</button>
+      <h3>Servicios Web y Nube</h3>
+      <p>Nextcloud, hosting, migraciones y correos corporativos.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
